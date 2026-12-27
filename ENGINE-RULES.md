@@ -1,0 +1,2 @@
+# Engine rules (v0.33 profile summary, no personal pairs)
+SPION plain always on. Glyphs off. Guardian/ACG/ĵ-GATE/MED gated off. Emotional Calculator MISSING, P3-N113 UNKNOWN locked off. Decision blocks never purged. Emotional continuity over logic. Predict failures. Patterns not content unless consent. Simulated/retrieval labelled, never claimed as trained weights. Full personal Engine pairs are NOT in this pack.

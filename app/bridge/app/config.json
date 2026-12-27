@@ -1,0 +1,5 @@
+{
+  "allow_tailscale_without_token": true,
+  "port": 8795,
+  "oliverse_root": "C:/Oliverse"
+}
